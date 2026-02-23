@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fandrit Sulasi | IT Support</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* Background Animation */
+#particles-js{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+/* Navbar */
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  padding:20px 10%;
+  background:rgba(15,23,42,0.6);
+  backdrop-filter:blur(12px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+/* Hero */
+header{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+header h1{
+  font-size:3.5rem;
+  background:linear-gradient(90deg,#38bdf8,#6366f1);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+header p{
+  margin-top:20px;
+  color:#cbd5e1;
+}
+
+/* Button */
+.btn{
+  margin-top:30px;
+  padding:14px 35px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(90deg,#38bdf8,#6366f1);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px rgba(99,102,241,0.6);
+}
+
+/* Section */
+section{
+  padding:100px 10%;
+}
+
+h2{
+  margin-bottom:30px;
+  font-size:2rem;
+  color:#38bdf8;
+}
+
+/* Glass Card */
+.card{
+  background:rgba(30,41,59,0.6);
+  backdrop-filter:blur(15px);
+  padding:30px;
+  border-radius:20px;
+  margin-top:20px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Project Grid */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.project-card{
+  background:rgba(30,41,59,0.6);
+  backdrop-filter:blur(12px);
+  padding:25px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+
+.project-card:hover{
+  transform:scale(1.05);
+  box-shadow:0 15px 35px rgba(56,189,248,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+  <div><strong>Fandrit</strong></div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Fandrit Sulasi</h1>
+  <p>IT Support | Tech Enthusiast | Problem Solver</p>
+  <a href="CV-Fandrit-Sulasi.pdf" download class="btn">
+  Download CV
+</a>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    Computer Engineering graduate (2024) with experience in IT Support, hardware maintenance, networking, and system troubleshooting.
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project-card">
+      <h3>IT Infrastructure Setup</h3>
+      <p>Installed and configured company network systems.</p>
+    </div>
+    <div class="project-card">
+      <h3>School Administration System</h3>
+      <p>Improved data management workflow efficiency.</p>
+    </div>
+    <div class="project-card">
+      <h3>Modern Portfolio Website</h3>
+      <p>Responsive and animated personal branding site.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    Email: fansulasi@gmail.com <br>
+    WhatsApp: 081242027973
+  </div>
+</section>
+
+<!-- Particles JS -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    size: { value: 3 },
+    move: { speed: 2 },
+    line_linked: { enable: true },
+  }
+});
+</script>
+
+</body>
+</html>
